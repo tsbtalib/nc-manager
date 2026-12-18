@@ -30,8 +30,10 @@ php app/deploy/deploy.php --project=mysite --apply
 
 ## 🏁 Getting started
 
+⬇️ **Download** `nc-manager-v1.0.zip` from **[Releases](https://github.com/tsbtalib/nc-manager/releases/latest)**, or just clone the repo.
+
 1. Install [XAMPP](https://www.apachefriends.org/) (or any PHP 8 + Apache) 🐘
-2. Drop this folder into `htdocs/`
+2. Unzip it and drop the `nc-manager` folder into `htdocs/`
 3. Open `http://localhost/nc-manager/`
 4. Fill in your hosting details once. They're saved to `app/config.php`, which is git-ignored 🔒
 5. For the CLI, copy `app/deploy/projects.example.json` to `projects.json` and add your sites
