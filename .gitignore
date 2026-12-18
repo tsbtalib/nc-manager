@@ -1,0 +1,6 @@
+.DS_Store
+app/config.php
+app/deploy/projects.json
+app/deploy/host-keys.json
+app/deploy/test-artifacts/
+app/deploy/*.lock

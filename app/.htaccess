@@ -1,0 +1,12 @@
+# NC Manager Security
+Options -Indexes
+
+<FilesMatch "^(config\.php)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Increase upload limits for file manager
+php_value upload_max_filesize 128M
+php_value post_max_size 128M
+php_value max_execution_time 300

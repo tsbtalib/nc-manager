@@ -1,0 +1,23 @@
+{
+  "projects": {
+    "example": {
+      "source": "C:/path/to/project/dist",
+      "remote": "/home/CPANEL_USER/example.com",
+      "url": "https://example.com/",
+      "method": "auto",
+      "exclude": ["*.map"],
+      "include_protected": [],
+      "git": {
+        "repository": "C:/path/to/project",
+        "ref": "HEAD",
+        "subdirectory": "dist"
+      },
+      "rsync": {
+        "binary": "rsync",
+        "ssh_binary": "ssh",
+        "identity_file": "C:/Users/YOU/.ssh/namecheap_deploy",
+        "known_hosts": "C:/Users/YOU/.ssh/known_hosts"
+      }
+    }
+  }
+}
